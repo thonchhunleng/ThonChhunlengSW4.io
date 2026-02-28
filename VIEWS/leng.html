@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to JavaScript</title>
+    
+    <link rel="stylesheet" href="../CSS/leng.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="../JS/leng.js"></script>
+</head>
+
+<body>
+    <form class="p" onsubmit="return false;">
+       <input onclick="actionbulton()" id="btn-show" type="button" value="OPEN">
+        <div class="container" id ="comtainer"> 
+             <h1>Booking payment currency</h1>
+            <label for="payment">Payment:</label>
+            <i onclick="toggleIcon()" id="toggle" class="fa-solid fa-eye"></i>
+            <!-- <i  class="fa-solid fa-eye-slash"></i> -->
+            <input type="text" placeholder="Enter your Payment" id="payment" disabled>
+            <button type="button" onclick="getPayment()">Generate</button>
+            <link rel="stylesheet" href="">
+        </div>
+         
+    </form>
+</body>
+</html>

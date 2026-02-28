@@ -1,0 +1,90 @@
+body{
+    justify-content: center;
+    font-family: sans-serif;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+    background:linear-gradient(rgb(148, 130, 38),rgb(255, 204, 0),rgb(133, 84, 15) )
+
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em, rgba(90, 125, 188, 0.05) 0px 0.25em 1em;;
+
+
+}
+h2{
+    color: rgb(181, 152, 8);
+    margin-top:20px;
+}
+#result{
+
+    font-size: 90px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    margin: 40px;
+    
+}
+
+button{
+    color: aliceblue;
+    font-size: 30px;
+    width: 200px;
+    height: 60px;
+    border: none;
+    cursor: pointer;
+    background:  linear-gradient( rgb(162, 134, 33), rgb(201, 182, 10) ,rgb(90, 74, 23)
+    );
+    border-radius: 50px;
+
+}
+
+button:hover{
+    transform:
+    translateY(-6px) scale(1.05);
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.35);
+}
+
+
+
+/* Boxes wrapper */
+
+.box-group{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Each box */
+
+.box{
+
+    height: 40px;
+    border-radius: 30px;
+    background: linear-gradient( rgb(162, 134, 33), rgb(201, 182, 10) ,rgb(90, 74, 23));
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+
+}
+
+/* Hover effect */
+
+.box:hover {
+    transform:
+    translateY(-6px) scale(1.05);
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.35);
+
+}

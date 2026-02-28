@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator total salary</title>
+    
+    <link rel="stylesheet" href="../CSS/commission.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="container">
+        <form onsubmit="return false">
+            <h1>Salary Calculator</h1>
+            <p>Enter your currrent salary and tip commission to calculator the total salary.</p>
+            <label for="salary">Currrent Salary:</label>
+            <i class="fa-solid fa-dollar-sign"></i>
+            <input type="number" id ="salary" placeholder="Enter your commission(%)" required>
+            <br />
+            <label for="commission">Tip Commission:</label>
+            <i class="fa-solid fa-percent"></i>
+            <input type="number" id ="commission"placeholder="Enter your commission(%)" required>
+            <br />
+            <button type="submit" id="calculate-btn">CALCULATE</button>
+            <label id="total-salary">Total-Salary: <span id="total"></span>
+            </label>
+            
+        </form>
+    </div>
+</body>
+    <script src="../JS/commission.js"></script>
+</html>
